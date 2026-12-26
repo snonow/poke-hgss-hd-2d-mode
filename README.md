@@ -3,9 +3,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases"><img alt="Status: v0.1 in progress" src="https://img.shields.io/badge/status-v0.1%20in%20progress-f2b26b"></a>
+  <a href="../../releases"><img alt="Status: v0.3 pre-release" src="https://img.shields.io/badge/status-v0.3%20pre--release-f2b26b"></a>
   <img alt="Platform: macOS Apple Silicon" src="https://img.shields.io/badge/macOS-Apple%20Silicon-2b2350">
-  <img alt="Windows and Linux: planned" src="https://img.shields.io/badge/Windows%20%7C%20Linux-planned-6d6a8f">
+  <img alt="Windows, Linux and Android: experimental" src="https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20Android-experimental-6d6a8f">
   <img alt="Bring your own ROM" src="https://img.shields.io/badge/ROM-bring%20your%20own-b8607a">
   <img alt="Made with Godot 4" src="https://img.shields.io/badge/made%20with-Godot%204-478cbf">
 </p>
@@ -38,13 +38,14 @@ read on **your** machine the first time you launch it. The HD-2D part is the lig
 - ⚔️ **HeartGold battles**: the original generation IV rules, moves and trainers, with a quicker pace.
 - 🎵 **Original music and sound**: the game's own soundtrack and effects, from your cartridge.
 - 🌊 **Original animations**: sea, shore waves and flowers move exactly like on the DS.
-- 🤝 **Co-op**: explore Johto with a friend; one player hosts, the other joins.
+- 🤝 **Co-op**: explore Johto with a friend; one player hosts, up to three others join with a room code, from any device.
 - 💾 **Everything you expect**: Pokédex, party, bag, PC boxes, Poké Marts, trainers, saving.
 
 ## What you need
 
 - **Your own copy of Pokémon HeartGold (French version)**, as a ROM file made from your own cartridge.
-- A Mac with Apple Silicon (M1 or later) for now. Windows and Linux are planned.
+- A Mac with Apple Silicon (M1 or later), or a 64-bit Windows or Linux PC (experimental).
+- To play on an Android phone (experimental), a computer is needed once, to prepare the game files.
 
 That's it: no Python, no emulator, no extra download. On first launch, pick your ROM (or drop it on the app icon);
 the game prepares its files once, in about a minute, and starts.
@@ -56,9 +57,8 @@ ROM requests are deleted.
 
 | Version | Content | Status |
 |---|---|---|
-| **v0.1** | New Bark Town → first Gym badge, solo or 2-player co-op, macOS | 🛠️ in progress |
-| v0.2 | Windows and Linux builds | planned |
-| later | The rest of Johto, up to 4 players, day/night | planned |
+| **v0.3** | Remote co-op with a room code (up to 4), accounts, Windows, Linux and Android builds | 🧪 pre-release |
+| next | Trades, battles between players, polish | planned |
 
 ## FAQ
 
@@ -86,7 +86,8 @@ au premier lancement. Le HD-2D, c'est la lumière, la profondeur et la caméra.
 ### Ce qu'il faut
 
 - **Ta propre copie de Pokémon HeartGold (version française)**, en fichier ROM tiré de ta propre cartouche.
-- Un Mac Apple Silicon (M1 ou plus récent) pour l'instant ; Windows et Linux sont prévus.
+- Un Mac Apple Silicon (M1 ou plus récent), ou un PC Windows ou Linux 64 bits (expérimental).
+- Pour jouer sur un téléphone Android (expérimental), il faut une fois un ordinateur, qui prépare les fichiers du jeu.
 
 Au premier lancement, choisis ta ROM (ou dépose-la sur l'icône) : le jeu prépare ses fichiers une seule fois, en une minute environ.
 
@@ -94,7 +95,7 @@ Au premier lancement, choisis ta ROM (ou dépose-la sur l'icône) : le jeu prép
 
 ### Feuille de route
 
-v0.1 (en cours) : de Bourg Geon au premier badge, en solo ou à deux, sur macOS. Ensuite : Windows et Linux, puis le reste de Johto.
+v0.3 (pré-version) : coop à distance par code de salon (jusqu'à 4), comptes, versions Windows, Linux et Android. Ensuite : échanges et combats entre joueurs.
 
 ⭐ Mets une étoile au dépôt pour suivre le projet et être prévenu de la première version.
 
